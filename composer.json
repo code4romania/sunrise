@@ -18,7 +18,7 @@
         "blade-ui-kit/blade-icons": "^1.6",
         "filament/filament": "^4.0",
         "filament/spatie-laravel-media-library-plugin": "^4.0",
-        "guzzlehttp/guzzle": "^7.2",
+        "guzzlehttp/guzzle": "^8.6",
         "laravel/framework": "^13.0",
         "laravel/sanctum": "^4.5",
         "laravel/scout": "^11.11",
